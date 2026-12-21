@@ -1,0 +1,10 @@
+{
+  "name": "labyvoice-login",
+  "version": "1.0.0",
+  "description": "So speichert LabyVoice Minecraft-Logins: verschlüsselt mit einem Schlüssel, den nur der Browser hat.",
+  "main": "token-vault.js",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test/token-vault.test.js" }
+}
